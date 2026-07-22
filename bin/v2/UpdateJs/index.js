@@ -17,7 +17,7 @@ const updateAppJs = ({ inJsFilePath, inCheckLines,
         showLog
     });
 
-    return { importResult, useResult };
+    return importResult;
 };
 
 export default updateAppJs;
